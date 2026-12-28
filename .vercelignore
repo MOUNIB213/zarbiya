@@ -1,0 +1,7 @@
+.claude
+README.md
+DESIGN.md
+tests
+package.json
+package-lock.json
+eslint.config.js

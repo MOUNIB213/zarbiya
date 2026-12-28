@@ -1,0 +1,55 @@
+{
+  "door": "1132bf6e58a8ef94db30aca617843eef021124a50174588d7c5afe2c64ec0d40",
+  "about": {
+    "ar": "أنا منيب، أدرس في الثانوية وأتعلّم البرمجة بالبناء. أبدأ من مشكلة عند شخص حقيقي، ثم أبني لها موقعاً أو تطبيقاً أو بوتاً، وأستعين بالذكاء الاصطناعي حين يفيد. أكبر مشاريعي حتى الآن منصة كاملة لقسمي.",
+    "en": "I’m Mounib. I’m in high school and I learn programming by building. I start from a real person’s problem, then build a website, an app or a bot for it, and use AI where it helps. My biggest project so far is a full platform for my class."
+  },
+  "services": [
+    { "name": { "ar": "مواقع", "en": "Websites" }, "text": { "ar": "موقع لك أو لمشروعك، يعمل جيداً على الهاتف والحاسوب.", "en": "A site for you or your project that works well on phones and computers." } },
+    { "name": { "ar": "تطبيقات", "en": "Apps" }, "text": { "ar": "شاشات واضحة وخطوات قليلة، من الفكرة إلى نموذج تجرّبه.", "en": "Clear screens and few steps, from the idea to a prototype you can try." } },
+    { "name": { "ar": "بوتات", "en": "Bots" }, "text": { "ar": "بوت تيليجرام أو أداة ذكاء اصطناعي تنجز عنك عملاً متكرراً.", "en": "A Telegram bot or an AI tool that takes a repeated task off your hands." } },
+    { "name": { "ar": "استشارات", "en": "Advice" }, "text": { "ar": "نناقش فكرتك، وأقترح عليك الأدوات المناسبة وطريق البداية.", "en": "We talk through your idea and I suggest the right tools and a way to start." } }
+  ],
+  "contact": { "telegram": "mounibkhaldi", "instagram": "mounib_kh4ldi", "email": "khaldimounib1@gmail.com", "github": "MOUNIB213" },
+  "projects": [
+    {
+      "id": "fasl",
+      "title": { "ar": "فَصْل", "en": "FASL" },
+      "summary": { "ar": "منصة بنيتها تطوّعاً لقسمي في الثانوية، ليجد زملائي وأساتذتي يومهم الدراسي في مكان واحد.", "en": "A platform I built as a volunteer for my high school class, so classmates and teachers find the whole school day in one place." },
+      "body": {
+        "ar": "يجد التلميذ حصته القادمة وواجباته ودروسه، ويرى علاماته وحده مع أستاذ المادة. وينشر الأستاذ الواجب ويصحّحه ويدخل علامات مادته.\n\nوفيها مساعد ذكي يلخّص الدرس ويشرحه، ويصنع اختباراً قصيراً وخطة مراجعة.\n\nالمنصة خاصة بأعضاء القسم، لذلك لا رابط لها هنا.",
+        "en": "Students get their next class, homework and lessons, and only they and the subject teacher see their grades. Teachers set and mark homework and enter grades for their subject.\n\nAn AI assistant summarises and explains lessons, and writes short quizzes and revision plans.\n\nThe platform is private to class members, so there is no link here."
+      },
+      "tags": ["Next.js", "Supabase", "TypeScript"],
+      "link": "", "code": "", "hidden": false,
+      "images": [
+        { "src": "media/fasl/desk.jpg", "w": 1920, "h": 1043, "alt": { "ar": "الصفحة الأولى لمنصة فصل على الحاسوب: سبورة ودرس رياضيات وروبوت صغير", "en": "FASL’s first page on a computer: a blackboard, a maths lesson and a small robot" } },
+        { "src": "media/fasl/phone.jpg", "w": 585, "h": 1170, "alt": { "ar": "الصفحة نفسها على الهاتف", "en": "The same page on a phone" } }
+      ]
+    },
+    {
+      "id": "adhkar",
+      "title": { "ar": "أذكار ومواقيت", "en": "Adhkar" },
+      "summary": { "ar": "تطبيق أندرويد يعطي مواقيت الصلاة في 1541 بلدية جزائرية دون إنترنت، ومعه أذكار ومصحف وقبلة.", "en": "An Android app with offline prayer times for 1,541 Algerian communes, plus adhkar, Quran and qibla." },
+      "body": {
+        "ar": "تختار بلديتك مرة واحدة، ثم تعمل المواقيت دون اتصال في الولايات الـ69 كلها.\n\nوفي التطبيق مصحف وتلاوة، ومسبحة، واتجاه القبلة، وتنبيهات للصلاة والأذكار.",
+        "en": "Pick your commune once and prayer times keep working offline, across all 69 wilayas.\n\nThe app also has the Quran with recitation, a tasbih counter, the qibla direction, and reminders for prayers and adhkar."
+      },
+      "tags": ["Flutter", "Android"],
+      "link": "", "code": "https://github.com/MOUNIB213/adhkar-app", "hidden": false,
+      "images": [{ "src": "media/adhkar/cover.jpg", "w": 1600, "h": 1000, "alt": { "ar": "شعار التطبيق: هلال ذهبي يحتضن مسجداً تحت سماء ليلية", "en": "The app’s art: a golden crescent holding a mosque under a night sky" } }]
+    },
+    {
+      "id": "alkahf",
+      "title": { "ar": "الكهف", "en": "Al-Kahf" },
+      "summary": { "ar": "تطبيق أندرويد خاص بدائرة أصدقاء: منشورات وقصص ورسائل ومكالمات، بلا غرباء ولا خوارزمية.", "en": "A private Android app for one circle of friends: posts, stories, messages and calls, with no strangers and no algorithm." },
+      "body": {
+        "ar": "شبكة صغيرة لا يدخلها إلا من تعرفه. تنشر وتروي قصة وترسل وتتصل، ولا يرى ذلك إلا أصدقاؤك.",
+        "en": "A small network that only people you know can enter. Post, share a story, message and call, and only your friends see it."
+      },
+      "tags": ["Flutter", "Firebase", "Android"],
+      "link": "", "code": "https://github.com/MOUNIB213/alkahf-app", "hidden": false,
+      "images": [{ "src": "media/alkahf/cover.jpg", "w": 1600, "h": 1000, "alt": { "ar": "مدخل كهف مضاء بفانوس، وفيه فقاعتا حديث", "en": "A cave entrance lit by a lantern, with two chat bubbles inside" } }]
+    }
+  ]
+}

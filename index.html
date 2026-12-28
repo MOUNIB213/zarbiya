@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>منيب خالدي</title>
+<meta name="description" content="منيب خالدي يبني مواقع وتطبيقات وبوتات تيليجرام تحل مشاكل الناس. Mounib Khaldi builds websites, apps and Telegram bots that solve people’s problems.">
+<meta property="og:title" content="منيب خالدي · Mounib Khaldi">
+<meta property="og:description" content="مواقع وتطبيقات وبوتات تحل مشاكل الناس.">
+<meta name="theme-color" content="#3a271c">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/handjet-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#work" data-t="skip">إلى الأعمال</a>
+<canvas id="rug" aria-hidden="true"></canvas>
+<canvas id="flat" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <nav aria-label="أقسام الصفحة" data-l="nav">
+    <a href="#about" data-t="about">عني</a>
+    <a href="#work" data-t="work">أعمالي</a>
+    <a href="#contact" data-t="contact">تواصل</a>
+  </nav>
+  <div>
+    <button type="button" id="calm" aria-pressed="false" data-t="calm">ثبّت الخيوط</button>
+    <button type="button" id="lang" lang="en">English</button>
+  </div>
+</header>
+
+<main>
+  <section id="top" class="hero" data-ground="3">
+    <h1 id="name" class="knit" data-max="5" data-lines="1">منيب خالدي</h1>
+    <div class="lead" data-w>
+      <p data-t="lead">أبني مواقع وتطبيقات وبوتات تحل مشاكل الناس.</p>
+      <a class="btn" href="#work" data-t="see">شاهد أعمالي</a>
+    </div>
+  </section>
+  <div class="frieze" data-ground="3" data-frieze="motif" data-name="منيب خالدي"></div>
+
+  <section id="about" class="about light" data-ground="0" data-frieze="line" aria-labelledby="h-about">
+    <h2 id="h-about" class="sr" data-t="about">عني</h2>
+    <p id="story" data-w></p>
+    <div class="medal" data-name="منيب خالدي" aria-hidden="true"></div>
+  </section>
+  <ul id="services"></ul>
+
+  <section id="work" class="work" data-ground="3" data-frieze="teeth" aria-labelledby="h-work">
+    <h2 id="h-work" class="knit" data-max="3" data-lines="1" data-t="work">أعمالي</h2>
+    <p data-w data-t="note">لكل مشروع زخرفة تتولد من اسمه.</p>
+    <p id="problem" role="status" hidden></p>
+  </section>
+  <div id="projects"></div>
+
+  <section id="contact" class="contact" data-ground="3" data-frieze="teeth" aria-labelledby="h-contact">
+    <h2 id="h-contact" class="knit" data-max="2" data-lines="3" data-t="ask">عندك فكرة؟ راسلني.</h2>
+  </section>
+  <div id="fringe"><ul id="tassels"></ul></div>
+</main>
+
+<div class="floats">
+  <a href="#top" id="rise" hidden><span data-t="rise">إلى أول الزربية</span> <output id="count" aria-hidden="true"></output></a>
+  <div id="quick">
+    <ul id="quick-list" hidden></ul>
+    <button type="button" id="quick-open" aria-expanded="false" aria-controls="quick-list" data-t="write">راسلني</button>
+  </div>
+</div>
+
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<noscript><p class="nojs">تحتاج هذه الصفحة إلى JavaScript لعرض الأعمال. تجدها أيضاً على <a href="https://github.com/MOUNIB213">github.com/MOUNIB213</a>.</p></noscript>
+</body>
+</html>
