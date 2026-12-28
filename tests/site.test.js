@@ -136,7 +136,7 @@ test('تفاصيل المشروع تُفتح من رابطها، وتُغلق ب
 
 test('اللوحة: ربط، ثم مشروع جديد بصورة، ثم نشر', opts, async () => {
   const gh = fakeGitHub({ 'content.json': JSON.stringify(json), 'media/fasl/desk.jpg': 'x' });
-  const { page, errors, done } = await visit({ hash: `#${WORD}`, gh });
+  const { page, errors, done } = await visit({ hash: `#${WORD}`, gh, init: () => localStorage.setItem('studio-token', 'other-site') });
   const panel = page.locator('.studio');
   await panel.waitFor();
 
@@ -145,6 +145,9 @@ test('اللوحة: ربط، ثم مشروع جديد بصورة، ثم نشر',
   await panel.getByText('المفتاح غير صحيح').waitFor();
   await panel.getByLabel('المفتاح', { exact: true }).fill('good');
   await panel.getByRole('button', { name: 'اربط', exact: true }).click();
+
+  await panel.getByRole('button', { name: 'أضف مشروعاً' }).waitFor();
+  assert.deepEqual(await page.evaluate(() => [localStorage.getItem('studio-token'), localStorage.getItem('zarbiya-token')]), ['other-site', 'good'], 'مفتاح الموقع الآخر لا يُمس');
 
   await panel.getByRole('button', { name: 'أضف مشروعاً' }).click();
   await panel.getByLabel('بالعربية').first().fill('مشروع التجربة');

@@ -3,7 +3,7 @@ import { OWNER, REPO, BRANCH, CONTACTS, normalize, serialize, slugify, safeUrl, 
 import { createRepo } from './github.js';
 import { swatch } from './loom.js';
 
-const KEY = 'studio-token';
+const KEY = `${REPO}-token`; // مواقع الحساب نفسه على GitHub Pages تتشارك ذاكرة المتصفح
 const NEW_TOKEN = `https://github.com/settings/personal-access-tokens/new?${new URLSearchParams({ name: 'zarbiya dashboard', description: 'لوحة موقعي الشخصي', target_name: OWNER, contents: 'write' })}`;
 const ERRORS = {
   offline: 'لا يوجد اتصال بالإنترنت. تغييراتك باقية هنا، أعد المحاولة حين يعود.',
